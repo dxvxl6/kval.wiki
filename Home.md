@@ -42,6 +42,7 @@
 
 
 Макеты приложения
+
 ![image](https://github.com/user-attachments/assets/047f4ff1-2aed-4526-aa31-4611acfb13be)
 
 ![image](https://github.com/user-attachments/assets/885b43bc-f61d-4810-ba04-177839c04047)
@@ -53,6 +54,7 @@
 ![image](https://github.com/user-attachments/assets/818e2035-b58f-439b-ad4b-2d2d86ee8e36)
 
 Код приложения
+
 namespace CourseWork
 {
     public class BD
@@ -363,6 +365,7 @@ namespace CourseWork
 }
 
 Тестовый граф, тестовые пути и результаты тест‐кейсов
+
 ![image](https://github.com/user-attachments/assets/4753579f-5fae-4931-8ef0-c8c2835b193c)
 
 1.Открытие программы;  
