@@ -13,27 +13,26 @@
 - быстрый и легкий просмотр расписания;
 - ограничение размера приложения до 100 Мбайт на жестком диске и потребления не более 128 Мбайт оперативной памяти.
 
+Диаграмма вариантов использования
 ![диаграмма вариантов использования](https://github.com/user-attachments/assets/1aa873bb-5644-48ff-8f2c-59d1713012ba)
-
+Диаграмма детализации
 ![диаграмма детализация](https://github.com/user-attachments/assets/b37c5c99-6f13-4544-9227-a48680062a1f)
-
+Диаграмма деятельности
 ![диаграмма деятельности](https://github.com/user-attachments/assets/f421402f-35eb-4583-a5c5-7d5479ebf152)
-
+Диаграмма компонентов без БД
 ![диаграмма компонентов без бд](https://github.com/user-attachments/assets/0a2eb16a-24a7-4951-9187-2c704b433e2b)
-
+Диаграмма компонентов с БД
 ![диаграмма компонентов с бд](https://github.com/user-attachments/assets/bd7fedbf-2906-4883-8be9-a9a721e93394)
-
+Диаграмма последовательностей
 ![диаграмма посл](https://github.com/user-attachments/assets/7f49283a-4cba-4663-84ac-813c67066cd1)
-
+Диаграмма потоков
 ![диаграмма потоков](https://github.com/user-attachments/assets/3d94bfdf-57f4-40eb-9ff2-653e84beee7b)
-
+Диаграмма развертывания
 ![диаграмма развертывания](https://github.com/user-attachments/assets/0532b179-7ad1-4af0-8362-0d89142691a3)
-
+Диаграмма состояния
 ![диаграмма состояния](https://github.com/user-attachments/assets/ca4249d7-1fbe-46fc-9d9b-5b2c04feca27)
 
-![диаграмма последовательностей](https://github.com/user-attachments/assets/8be21fcd-f71d-4514-8a5a-655cb13a7827)
-
-
+Макеты приложения
 ![image](https://github.com/user-attachments/assets/047f4ff1-2aed-4526-aa31-4611acfb13be)
 
 ![image](https://github.com/user-attachments/assets/885b43bc-f61d-4810-ba04-177839c04047)
@@ -44,7 +43,7 @@
 
 ![image](https://github.com/user-attachments/assets/818e2035-b58f-439b-ad4b-2d2d86ee8e36)
 
-
+Код приложения
 namespace CourseWork
 {
     public class BD
@@ -354,6 +353,7 @@ namespace CourseWork
     }
 }
 
+Тестовый граф, тестовые пути и результаты тест‐кейсов
 ![image](https://github.com/user-attachments/assets/4753579f-5fae-4931-8ef0-c8c2835b193c)
 
 1.Открытие программы;  
