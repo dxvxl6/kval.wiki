@@ -22,14 +22,11 @@
 Диаграмма деятельности
 ![диаграмма деятельности](https://github.com/user-attachments/assets/f421402f-35eb-4583-a5c5-7d5479ebf152)
 
-Диаграмма компонентов без БД
-![диаграмма компонентов без бд](https://github.com/user-attachments/assets/0a2eb16a-24a7-4951-9187-2c704b433e2b)
-
-Диаграмма компонентов с БД
-![диаграмма компонентов с бд](https://github.com/user-attachments/assets/bd7fedbf-2906-4883-8be9-a9a721e93394)
+Диаграмма компонентов 
+![image](https://github.com/user-attachments/assets/88b95ef9-2ee4-4550-a6fa-298d43ae45ca)
 
 Диаграмма последовательностей
-![диаграмма посл](https://github.com/user-attachments/assets/7f49283a-4cba-4663-84ac-813c67066cd1)
+![image](https://github.com/user-attachments/assets/13479aad-8029-42e2-bbfc-2de6aee83383)
 
 Диаграмма потоков
 ![диаграмма потоков](https://github.com/user-attachments/assets/3d94bfdf-57f4-40eb-9ff2-653e84beee7b)
