@@ -20,13 +20,13 @@
 ![диаграмма детализация](https://github.com/user-attachments/assets/b37c5c99-6f13-4544-9227-a48680062a1f)
 
 Диаграмма деятельности
-![диаграмма деятельности](https://github.com/user-attachments/assets/f421402f-35eb-4583-a5c5-7d5479ebf152)
+![image](https://github.com/user-attachments/assets/13479aad-8029-42e2-bbfc-2de6aee83383)
 
 Диаграмма компонентов 
 ![image](https://github.com/user-attachments/assets/88b95ef9-2ee4-4550-a6fa-298d43ae45ca)
 
 Диаграмма последовательностей
-![image](https://github.com/user-attachments/assets/13479aad-8029-42e2-bbfc-2de6aee83383)
+![image](https://github.com/user-attachments/assets/22420791-5914-4470-94bd-a5694a4f65da)
 
 Диаграмма потоков
 ![диаграмма потоков](https://github.com/user-attachments/assets/3d94bfdf-57f4-40eb-9ff2-653e84beee7b)
