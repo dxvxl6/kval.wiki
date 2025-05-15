@@ -16,16 +16,13 @@
 Диаграмма вариантов использования
 ![диаграмма вариантов использования](https://github.com/user-attachments/assets/1aa873bb-5644-48ff-8f2c-59d1713012ba)
 
-Диаграмма детализации
-![диаграмма детализация](https://github.com/user-attachments/assets/b37c5c99-6f13-4544-9227-a48680062a1f)
-
 Диаграмма деятельности
-![image](https://github.com/user-attachments/assets/13479aad-8029-42e2-bbfc-2de6aee83383)
+![image](https://github.com/user-attachments/assets/e44fb97f-1d9d-456c-aaf0-54bbc7b2cea9)
 
 Диаграмма компонентов 
 ![image](https://github.com/user-attachments/assets/88b95ef9-2ee4-4550-a6fa-298d43ae45ca)
 
-Диаграмма последовательностей
+Диаграмма последовательности
 ![image](https://github.com/user-attachments/assets/22420791-5914-4470-94bd-a5694a4f65da)
 
 Диаграмма потоков
